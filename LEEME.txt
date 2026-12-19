@@ -1,0 +1,8 @@
+EASYFRAME PORTAFOLIO ACTUALIZADO
+
+1. Extrae la carpeta easyframe_site completa.
+2. Abre index.html en tu navegador.
+3. Mantén la carpeta videos junto a index.html; no cambies los nombres de los archivos.
+
+La página incluye los 9 vídeos, los precios aprobados, el contacto de WhatsApp
+y el showcase con reproducción independiente por columna.
